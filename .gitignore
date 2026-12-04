@@ -1,0 +1,10 @@
+node_modules
+dist
+.vercel
+.env
+.env.local
+
+# Course guides, demo HTML, and design exports
+*.docx
+Day4_Demo_Buggy_ExpenseTracker.html
+stitch_expense_tracker_mobile_dashboard02Dec/
